@@ -1,0 +1,58 @@
+{
+  "start": {
+    "title": "Forest Fork",
+    "description": "You stand at a fork in the woods. To the north the trail winds toward a lonely cabin. To the east a stream glitters in the moonlight.",
+    "choices": [
+      {"text": "Head north to the cabin", "next_node": "cabin"},
+      {"text": "Follow the stream to the lake", "next_node": "lake"},
+      {
+        "text": "Use the glowing map to find a secret path",
+        "next_node": "secret_clearing",
+        "requires_item": "Glowing Map"
+      }
+    ]
+  },
+  "cabin": {
+    "title": "Cabin Door",
+    "description": "A small cabin sits among tall pines. The door is slightly ajar and you can hear the crackle of a fire inside.",
+    "choices": [
+      {"text": "Search the cabin", "next_node": "map_room"},
+      {"text": "Return to the fork", "next_node": "start"}
+    ]
+  },
+  "map_room": {
+    "title": "Map Room",
+    "description": "You find an old parchment map glowing beneath a lantern. It instantly feels like a valuable clue for your adventure.",
+    "choices": [
+      {"text": "Take the map and continue deeper", "next_node": "treasure"},
+      {"text": "Return to the fork", "next_node": "start"}
+    ],
+    "add_item": "Glowing Map"
+  },
+  "lake": {
+    "title": "Misty Lake",
+    "description": "A quiet lake stretches out beneath a silver moon. A rowboat is tied to a post near the shore.",
+    "choices": [
+      {"text": "Take the rowboat across the lake", "next_node": "island"},
+      {"text": "Go back to the fork", "next_node": "start"}
+    ]
+  },
+  "treasure": {
+    "title": "Hidden Treasure",
+    "description": "Inside the cabin you discover a small chest filled with old coins and a glowing map. You feel a sense of accomplishment.",
+    "choices": [],
+    "is_end": true
+  },
+  "island": {
+    "title": "Island Shrine",
+    "description": "On the island, a quiet shrine glows softly. The adventure has led you to a peaceful end.",
+    "choices": [],
+    "is_end": true
+  },
+  "secret_clearing": {
+    "title": "Secret Clearing",
+    "description": "Following the map reveals a hidden clearing with a gentle waterfall. This secret ending feels like a reward for exploring.",
+    "choices": [],
+    "is_end": true
+  }
+}
